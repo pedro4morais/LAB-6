@@ -43,6 +43,7 @@ void convertBinary(ifstream& inFile)
 
     // Read one binary number at a time.
     // The first get starts reading each line, and the second get moves to the next character inside the line.
+    // I initialize my variables to store the binary number, the decimal result, and check for errors.
     while (inFile.get(digit))
     {
         int decimalNumber = 0;
